@@ -1,3 +1,17 @@
+# 🔧 Change MAC — Configuração de interfaces
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Linux-blue) ![Contexto](https://img.shields.io/badge/Contexto-Rede-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Utilitário Linux para configuração do endereço MAC de interfaces locais. Utilize somente em dispositivos próprios ou administrados com autorização.
+
+> Revisão exclusivamente documental. O conteúdo original, referências e créditos estão preservados abaixo. Instalação e funcionalidades não foram revalidadas.
+
+---
+
+## 📚 Documentação original
+
 O script CHANGE MAC é uma ferramenta de linha de comando projetada para alterar o endereço MAC (Media Access Control) de uma interface de rede em sistemas Linux. O script lista as interfaces de rede disponíveis, permite ao usuário selecionar uma interface pelo número e altera o endereço MAC da interface selecionada para um valor aleatório que começa com 02. Este script pode ser usado para aumentar a privacidade e a segurança ao se conectar a redes públicas, testar políticas de segurança de rede, ou simplesmente para fins de diagnóstico e teste.
 
 Sistema operacional Linux com o utilitário ip instalado (disponível na maioria das distribuições Linux modernas).
